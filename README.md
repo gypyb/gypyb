@@ -1,46 +1,66 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./hero-static.svg">
-  <img src="./hero.svg" width="100%" alt="GYPYB — Guillermo Pérez Bartolomé. Ingeniería Informática y desarrollo de software. Portada monocroma con líquido metálico y partículas digitales.">
+  <img src="./hero.svg" width="100%" alt="GYPYB — Guillermo Pérez Bartolomé. Software Engineer freelance. Productos web, cloud, automatización e IA aplicada. Terminal de código con efectos digitales.">
 </picture>
 
 <p align="center">
-  <a href="#proyectos">Explorar proyectos ↗</a> &nbsp; · &nbsp;
-  <a href="https://github.com/gypyb?tab=repositories">Todos mis repositorios</a>
+  <a href="#productos">Productos ↗</a> &nbsp; · &nbsp;
+  <a href="#experiencia-técnica">Experiencia técnica</a> &nbsp; · &nbsp;
+  <a href="https://github.com/gypyb?tab=repositories">Código público</a>
 </p>
 
-## Hola, soy Guillermo.
+## Software Engineer · Freelance
 
-Estudiante de **Ingeniería Informática en la UEM**. Desarrollo proyectos que conectan la lógica del software con aplicaciones reales: desde compiladores hasta experiencias web.
+Soy Guillermo. Trabajo como **autónomo y desarrollador de software**, construyendo productos web, integraciones API y flujos de automatización. Combino el desarrollo full stack con experiencia en plataformas de datos y despliegues cloud.
 
-Me interesa entender cómo funcionan las cosas y convertir ideas en software que se pueda usar.
+Mi trabajo abarca desde el procesamiento documental y los pipelines de datos hasta aplicaciones interactivas y herramientas conectadas a operaciones reales.
+
+<img src="./tech.svg" width="100%" alt="TypeScript · Next.js · Node.js · Python · React · Azure · Supabase · Docker">
+
+### Experiencia técnica
+
+- **Web y backend:** TypeScript, JavaScript, Next.js, React, Node.js, Python y Django. Integraciones de APIs y automatización de procesos.
+- **Cloud y datos:** Azure, Databricks, SQL y Snowflake. Pipelines de ingesta y transformación de datos, con experiencia profesional en Ayesa.
+- **Despliegue y acceso a datos:** Docker, Azure AKS, Vercel y políticas de acceso por usuario en Supabase.
+- **IA aplicada al desarrollo:** Codex y Claude Code para implementación, depuración, refactorización y verificación iterativa; integración de APIs de modelos y flujos de generación audiovisual.
 
 <br>
 
-### Tecnologías presentes en mis proyectos
+## Productos
 
-<img src="./tech.svg" width="100%" alt="C · Flex y Bison · MIPS · TypeScript · React · Supabase">
-
-<br>
-
-## Proyectos
-
-<a href="https://github.com/gypyb/Compilador">
-  <img src="./project-compiler.svg" width="100%" alt="01 — Compilador para Python. C, Flex, Bison y MIPS. Ver repositorio.">
+<a href="https://factuscan.app">
+  <img src="./project-factuscan.svg" width="100%" alt="FactuScan — OCR de facturas y gestión documental. Next.js, TypeScript, Azure y Supabase. Ver producto.">
 </a>
 
-**Del lenguaje al ensamblador.** Proyecto colaborativo de un compilador para Python con Flex y Bison y generación de código MIPS. Mi contribución se centra en el desarrollo de la gramática y el análisis sintáctico.
+**Del documento al dato útil.** OCR de facturas, revisión de datos y reporting exportable. Desarrollo con Next.js, TypeScript y Node.js, integración de Azure OCR y APIs externas, acceso por usuario con Supabase y despliegue en Vercel.
 
-[Explorar el compilador →](https://github.com/gypyb/Compilador)
+[Ver FactuScan →](https://factuscan.app)
 
 <br>
 
-<a href="https://github.com/gypyb/quiniela-mundial-2026">
-  <img src="./project-quiniela.svg" width="100%" alt="02 — Quiniela Mundial 2026. React, TypeScript y Supabase. Ver repositorio.">
+<a href="https://gravitydominion.com">
+  <img src="./project-gravity.svg" width="100%" alt="Gravity Dominion — Juego incremental en navegador. JavaScript, Node.js y Three.js. Ver producto.">
 </a>
 
-**Una idea convertida en aplicación web.** Quiniela del Mundial 2026 desarrollada con React y TypeScript, con Supabase para la capa de datos.
+**Software interactivo en el navegador.** Juego incremental con JavaScript, Node.js y Three.js. Modelado de progresión y economía mediante simulaciones, optimización de recursos visuales y reutilización de geometrías y buffers.
 
-[Explorar la aplicación →](https://github.com/gypyb/quiniela-mundial-2026)
+[Ver Gravity Dominion →](https://gravitydominion.com)
+
+<br>
+
+<a href="https://dpullpoint.com">
+  <img src="./project-dpullpoint.svg" width="100%" alt="DPullPoint — Catálogo y herramientas para operaciones de vending. Inventario, automatización y reporting. Ver proyecto.">
+</a>
+
+**Operaciones físicas conectadas con software.** Catálogo web y herramientas para inventario, apoyo a la reposición e informes de gestión en vending.
+
+[Ver DPullPoint →](https://dpullpoint.com)
+
+<br>
+
+### Más código público
+
+[Compilador para Python con Flex, Bison y MIPS](https://github.com/gypyb/Compilador) · [Quiniela Mundial 2026 con React y TypeScript](https://github.com/gypyb/quiniela-mundial-2026)
 
 <br>
 
