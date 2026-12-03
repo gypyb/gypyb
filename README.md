@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./hero-static.svg">
-  <img src="./hero.svg" width="100%" alt="GYPYB — Guillermo Pérez Bartolomé. Software Engineer freelance. Productos web, cloud, automatización e IA aplicada. Terminal de código con efectos digitales.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./hero-static-v2.svg">
+  <img src="./hero-v2.svg" width="100%" alt="GYPYB — Guillermo Pérez Bartolomé. Software Engineer freelance. Productos web, cloud, automatización e IA aplicada. Terminal de código con efectos digitales.">
 </picture>
 
 <p align="center">
@@ -15,7 +15,7 @@ Soy Guillermo. Trabajo como **autónomo y desarrollador de software**, construye
 
 Mi trabajo abarca desde el procesamiento documental y los pipelines de datos hasta aplicaciones interactivas y herramientas conectadas a operaciones reales.
 
-<img src="./tech.svg" width="100%" alt="TypeScript · Next.js · Node.js · Python · React · Azure · Supabase · Docker">
+<img src="./tech-v2.svg" width="100%" alt="TypeScript · Next.js · Node.js · Python · React · Azure · Supabase · Docker">
 
 ### Experiencia técnica
 
