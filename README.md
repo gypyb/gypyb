@@ -1,67 +1,38 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./hero-static-v2.svg">
-  <img src="./hero-v2.svg" width="100%" alt="GYPYB — Guillermo Pérez Bartolomé. Software Engineer freelance. Productos web, cloud, automatización e IA aplicada. Terminal de código con efectos digitales.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./presentation-v3-mobile-static.svg">
+  <source media="(max-width: 640px)" srcset="./presentation-v3-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./presentation-v3-desktop-static.svg">
+  <img src="./presentation-v3-desktop.svg" width="100%" alt="Guillermo Pérez Bartolomé — Software Engineer freelance. Desarrollo full stack, APIs, cloud, datos, automatización e IA aplicada. Experiencia en Ayesa. Productos: FactuScan, Gravity Dominion y DPullPoint.">
 </picture>
 
 <p align="center">
-  <a href="#productos">Productos ↗</a> &nbsp; · &nbsp;
-  <a href="#experiencia-técnica">Experiencia técnica</a> &nbsp; · &nbsp;
-  <a href="https://github.com/gypyb?tab=repositories">Código público</a>
+  <a href="https://factuscan.app">FactuScan ↗</a> &nbsp; · &nbsp;
+  <a href="https://gravitydominion.com">Gravity Dominion ↗</a> &nbsp; · &nbsp;
+  <a href="https://dpullpoint.com">DPullPoint ↗</a> &nbsp; · &nbsp;
+  <a href="https://github.com/gypyb?tab=repositories">Código público ↗</a>
 </p>
 
-## Software Engineer · Freelance
+<details>
+<summary>Leer la presentación en texto y explorar el código</summary>
 
-Soy Guillermo. Trabajo como **autónomo y desarrollador de software**, construyendo productos web, integraciones API y flujos de automatización. Combino el desarrollo full stack con experiencia en plataformas de datos y despliegues cloud.
+## Guillermo Pérez Bartolomé · Software Engineer freelance
 
-Mi trabajo abarca desde el procesamiento documental y los pipelines de datos hasta aplicaciones interactivas y herramientas conectadas a operaciones reales.
+Trabajo como autónomo construyendo productos web, integraciones API y automatizaciones. Combino desarrollo full stack, plataformas de datos y despliegues cloud.
 
-<img src="./tech-v2.svg" width="100%" alt="TypeScript · Next.js · Node.js · Python · React · Azure · Supabase · Docker">
-
-### Experiencia técnica
-
-- **Web y backend:** TypeScript, JavaScript, Next.js, React, Node.js, Python y Django. Integraciones de APIs y automatización de procesos.
-- **Cloud y datos:** Azure, Databricks, SQL y Snowflake. Pipelines de ingesta y transformación de datos, con experiencia profesional en Ayesa.
+- **Web y backend:** TypeScript, JavaScript, Next.js, React, Node.js, Python y Django.
+- **Cloud y datos:** Azure, Databricks, SQL y Snowflake; pipelines de ingesta y transformación de datos, con experiencia profesional en Ayesa.
 - **Despliegue y acceso a datos:** Docker, Azure AKS, Vercel y políticas de acceso por usuario en Supabase.
-- **IA aplicada al desarrollo:** Codex y Claude Code para implementación, depuración, refactorización y verificación iterativa; integración de APIs de modelos y flujos de generación audiovisual.
+- **IA aplicada:** Codex y Claude Code para implementación, depuración y verificación iterativa; integración de APIs de modelos y flujos de generación audiovisual.
 
-<br>
+### Productos propios
 
-## Productos
+- [FactuScan](https://factuscan.app): OCR de facturas, revisión de datos y reporting exportable. Next.js, TypeScript, Node.js, Azure OCR, APIs externas, Supabase y Vercel.
+- [Gravity Dominion](https://gravitydominion.com): juego incremental con JavaScript, Node.js y Three.js. Economía simulada, optimización visual y reutilización de geometrías y buffers.
+- [DPullPoint](https://dpullpoint.com): catálogo web y herramientas para inventario, reposición e informes de gestión en vending.
 
-<a href="https://factuscan.app">
-  <img src="./project-factuscan.svg" width="100%" alt="FactuScan — OCR de facturas y gestión documental. Next.js, TypeScript, Azure y Supabase. Ver producto.">
-</a>
+### Código público
 
-**Del documento al dato útil.** OCR de facturas, revisión de datos y reporting exportable. Desarrollo con Next.js, TypeScript y Node.js, integración de Azure OCR y APIs externas, acceso por usuario con Supabase y despliegue en Vercel.
+- [Compilador para Python con Flex, Bison y MIPS](https://github.com/gypyb/Compilador).
+- [Quiniela Mundial 2026 con React y TypeScript](https://github.com/gypyb/quiniela-mundial-2026).
 
-[Ver FactuScan →](https://factuscan.app)
-
-<br>
-
-<a href="https://gravitydominion.com">
-  <img src="./project-gravity.svg" width="100%" alt="Gravity Dominion — Juego incremental en navegador. JavaScript, Node.js y Three.js. Ver producto.">
-</a>
-
-**Software interactivo en el navegador.** Juego incremental con JavaScript, Node.js y Three.js. Modelado de progresión y economía mediante simulaciones, optimización de recursos visuales y reutilización de geometrías y buffers.
-
-[Ver Gravity Dominion →](https://gravitydominion.com)
-
-<br>
-
-<a href="https://dpullpoint.com">
-  <img src="./project-dpullpoint.svg" width="100%" alt="DPullPoint — Catálogo y herramientas para operaciones de vending. Inventario, automatización y reporting. Ver proyecto.">
-</a>
-
-**Operaciones físicas conectadas con software.** Catálogo web y herramientas para inventario, apoyo a la reposición e informes de gestión en vending.
-
-[Ver DPullPoint →](https://dpullpoint.com)
-
-<br>
-
-### Más código público
-
-[Compilador para Python con Flex, Bison y MIPS](https://github.com/gypyb/Compilador) · [Quiniela Mundial 2026 con React y TypeScript](https://github.com/gypyb/quiniela-mundial-2026)
-
-<br>
-
-<img src="./signal.svg" width="100%" alt="Código. Ideas. Evolución.">
+</details>
